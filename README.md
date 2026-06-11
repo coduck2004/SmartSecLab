@@ -16,6 +16,9 @@ rammeverk i Python som samler inn, identifiserer og strukturerer sikkerhets-patc
 kildekode-repositories i Git og kobler dem opp til kjente sårbarheter oppført i CVE-databasen.
 Rammeverket støtter flere programmeringsspråk.
 
+Dette prosjektet er kollaborativt, og ble utviklet for å besvare en bachelor oppgave ved høyskolen Kristiania.
+Dette repositoriet er en kopi av repositoriet utviklet av bachelorgruppen, og alt innhold tilhører gruppen samlet. 
+
 ---
 
 ## Installasjon
